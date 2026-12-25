@@ -12,7 +12,7 @@ export default function ({ data, parentElement, setTriggerValue }) {
   else { let w = 0, n = 0, del = false; const step = () => { if (!tw.isConnected) return; const s = words[w]; n += del ? -1 : 1; tw.textContent = s.slice(0, n); let d = del ? 28 : 62; if (!del && n === s.length) { del = true; d = 1700; } else if (del && !n) { del = false; w = (w + 1) % words.length; d = 260; } setTimeout(step, d); }; step(); }
 
   const stage = root.querySelector(".hero-stage"), done = () => root.classList.add("is-live");
-  const fallback = () => { stage.replaceChildren(); const c = document.createElement("canvas"); stage.append(c); N.viz(c, "network", 1, { host: root }); done(); };
+  const fallback = () => { root.classList.add("is-flat"); stage.replaceChildren(); const c = document.createElement("canvas"); stage.append(c); N.viz(c, "network", 1, { host: root }); done(); };
   const webgl = () => { try { return !!document.createElement("canvas").getContext("webgl2"); } catch { return false; } };
   if (!webgl()) return fallback();
   /* fetched as text: Streamlit's static server may not label .js as a module */
