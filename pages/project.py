@@ -30,9 +30,8 @@ with st.container(key="sec-detail"):
     p = project
     left, right = st.columns([1.05, 1], gap="large", vertical_alignment="center")
     with left:
-        draft = '<em>Draft summary, not yet reviewed by the team</em>' if p["description_status"] == "draft" else ""
         st.html(f"""<header class="detail-head"><p class="card-num">Project {p['id']:02d}<span>{e(p['domain'])}</span></p>
-            <h1>{e(p['title'])}</h1><p class="lead">{e(p['description'] or 'Description not provided.')}</p>{draft}
+            <h1>{e(p['title'])}</h1><p class="lead">{e(p['description'] or 'Description not provided.')}</p>
             <p class="team"><b>Team</b>{e(', '.join(p['members']))}</p></header>""")
         with st.container(horizontal=True, key="detail-actions"):
             if p["github_url"]:

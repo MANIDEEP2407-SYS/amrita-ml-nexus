@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 from utils.excel_import import read_projects  # noqa: E402
 
 BLANK = {
-    "description": None, "description_status": "missing", "problem_statement": None,
+    "description": None, "problem_statement": None,
     "objective": None, "results": None, "domain": "Other", "categories": ["Other"],
     "tasks": [], "viz": "network", "pipeline": [], "algorithms": [],
     "technologies": [], "demo_url": None,

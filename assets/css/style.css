@@ -98,7 +98,7 @@ html { background: var(--deep); } body { background: transparent !important; }
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 18px 20px 20px; position: relative; z-index: 1; }
 .card-num { display: flex; justify-content: space-between; gap: 10px; font: 600 13.5px Inter, sans-serif; color: #B9A6FF; margin: 0 0 8px; } .card-num span { color: var(--muted); font-weight: 500; }
 .card h3 { font: 600 1.18rem/1.35 Sora, sans-serif; padding: 0; margin: 0 0 8px; } .card h3 a { color: #fff; text-decoration: none; } .card h3 a:hover { color: #A5F3FC; }
-.card-desc { color: #BECADD; font-size: .95rem; line-height: 1.55; margin: 0 0 12px; } .card-desc em, .detail-head em { font-style: normal; font-size: .8rem; color: #FBCFE8; background: rgba(236, 72, 153, .14); border-radius: 6px; padding: 2px 7px; white-space: nowrap; }
+.card-desc { color: #BECADD; font-size: .95rem; line-height: 1.55; margin: 0 0 12px; }
 .card-tasks { font-size: .86rem; color: #7DE3F4; font-weight: 500; margin: 0 0 12px; line-height: 1.5; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 0 0 14px; } .tags li { font: 500 12.5px Inter, sans-serif; margin: 0; padding: 5px 10px; border-radius: 8px; color: #D6E0F0; background: rgba(59, 130, 246, .15); box-shadow: inset 0 0 0 1px rgba(96, 165, 250, .25); } .tags .more, .tags .none { background: none; color: var(--muted); }
 .card-team { color: var(--muted); font-size: .88rem; line-height: 1.5; margin: auto 0 16px; }

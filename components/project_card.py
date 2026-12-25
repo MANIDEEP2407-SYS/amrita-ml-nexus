@@ -14,7 +14,7 @@ def _card(p: dict, shown: int = 5) -> dict:
     tech = lead + rest
     return {
         "id": p["id"], "title": p["title"], "description": p["description"],
-        "draft": p["description_status"] == "draft", "domain": p["domain"], "tasks": p["tasks"],
+        "domain": p["domain"], "tasks": p["tasks"],
         "members": p["members"], "github_url": p["github_url"], "viz": p["viz"],
         "viz_label": VIZ_LABELS.get(p["viz"], "Machine learning"),
         "tech": tech[:shown], "more": max(0, len(tech) - shown),

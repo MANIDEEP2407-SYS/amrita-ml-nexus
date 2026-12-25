@@ -24,7 +24,7 @@ Everything the site shows about projects comes from **`data/projects.json`**. Ed
 | Field | What it does |
 |---|---|
 | `github_url` | Repository link. `null` shows "Repository Coming Soon". |
-| `description`, `description_status` | Card and page summary. Set the status to `"final"` once the team has approved the text, and the "Draft summary" label goes away. |
+| `description` | Card and page summary. |
 | `problem_statement`, `objective` | `null` shows "Not provided". |
 | `results` | Text, or named metrics such as `{"Accuracy": "…", "F1-score": "…"}`. |
 | `categories`, `domain`, `algorithms`, `technologies` | Feed the filters and charts. |
@@ -41,7 +41,7 @@ Course details, the mentor, and the three featured projects are in `data/site.js
 
 - **Class spreadsheet:** titles, team members, datasets, methodology, repository links.
 - **Linked repositories (read December 2026):** algorithms and technologies, taken from imports and model constructors in the code, plus any live demo link.
-- **Written for this site:** the short descriptions (labelled as drafts), domains and categories.
+- **Written for this site:** the short descriptions, domains and categories.
 
 Results are not in the spreadsheet, so none are shown. The animations illustrate each technique and do not plot project data.
 
