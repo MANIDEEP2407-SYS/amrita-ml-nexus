@@ -97,7 +97,7 @@
     },
     "methodology": "Exploratory Data Analysis, Data Cleaning & Preprocessing, Feature Engineering, Classification, Clustering",
     "github_url": "https://github.com/swethambariv7/UCI_HeartDisease_and_CommunitiesAndCrime",
-    "description": "Pairs two UCI datasets: one to predict heart disease from clinical records, the other to study crime rates across US communities.",
+    "description": "Predicts heart disease from clinical records and violent crime rates across US communities, and groups wholesale customers by spending. Each task uses its own UCI dataset.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -153,7 +153,15 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": null,
+    "dataset_used": {
+      "name": "Heart Disease (classification), Communities and Crime (regression) and Wholesale Customers (clustering), all from UCI",
+      "links": [
+        "https://archive.ics.uci.edu/dataset/45/heart+disease",
+        "https://archive.ics.uci.edu/dataset/183/communities+and+crime",
+        "https://archive.ics.uci.edu/dataset/292/wholesale+customers"
+      ]
+    }
   },
   {
     "id": 3,
@@ -414,7 +422,7 @@
     },
     "methodology": null,
     "github_url": "https://github.com/rohith24576/ML-FIFA-project",
-    "description": "Evaluates football player performance using a FIFA player dataset.",
+    "description": "Predicts football players' performance scores and playing positions from match statistics, and groups players into tactical roles.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -781,7 +789,7 @@
     },
     "methodology": "Data Collection, Data Preprocessing, Exploratory Data Analysis (EDA), Feature Engineering, Feature Selection, Dataset Splitting (Training and Testing), Model Development, Model Evaluation, Sales Forecasting, Inventory Optimization, Result Visualization, Model Deployment",
     "github_url": "https://github.com/Ramjith821/RetailSalestest",
-    "description": "Forecasts retail sales from historical data and applies the forecasts to inventory optimisation.",
+    "description": "Predicts the profit on each retail sale and whether the item will be returned, and groups customers by buying behaviour.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -790,8 +798,7 @@
     "categories": [
       "Supervised Learning",
       "Unsupervised Learning",
-      "Predictive Analytics",
-      "Time Series"
+      "Predictive Analytics"
     ],
     "tasks": [
       "Regression",
@@ -799,7 +806,7 @@
       "Clustering",
       "Dimensionality Reduction"
     ],
-    "viz": "forecast",
+    "viz": "regression",
     "pipeline": [
       "Data Collection",
       "Preprocessing",
@@ -844,7 +851,8 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": null,
+    "scope_changed": true
   },
   {
     "id": 12,
@@ -862,7 +870,7 @@
     },
     "methodology": "Data Preprocessing, Feature Engineering, Data Splitting, Regression Algorithms, Classification Algorithms, Dimensionality Reduction, Model Evaluation, Model Interpretation",
     "github_url": "https://github.com/Nivesh-V/Cardiovascular-risk-analysis-ML-case-study-",
-    "description": "Analyses heart failure diagnosis data to estimate cardiovascular risk and group patients with similar profiles.",
+    "description": "Predicts cardiovascular disease and systolic blood pressure from about 70,000 patient records, and groups patients with similar profiles.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -917,7 +925,7 @@
       "Seaborn",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": "https://gcess2jfjzd93lvhftupnc.streamlit.app/"
   },
   {
     "id": 13,
@@ -1010,7 +1018,7 @@
     },
     "methodology": "Collect raw ride-hailing trip data from the dataset and preprocess it by handling missing values, removing duplicates, and extracting relevant features such as date, time, and location. Perform exploratory data analysis (EDA) to identify travel patterns, peak hours, and demand trends around railway stations.",
     "github_url": "https://github.com/SAMYUKTHARAVICHANDRAN/AI-Based-Ride-Hailing-Demand-Prediction-and-Service-Optimization",
-    "description": "Uses NYC taxi and limousine trip records to find peak hours and travel patterns, and to predict demand around railway stations.",
+    "description": "Uses NYC yellow taxi trips to predict fares, sort trips into low, medium and high fare bands, and group similar trips.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -1066,7 +1074,8 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": "https://nyc-taxi-ml-2026-dashboard.streamlit.app/",
+    "scope_changed": true
   },
   {
     "id": 15,
@@ -1243,7 +1252,7 @@
     },
     "methodology": "Data preprocessing and exploratory data analysis (EDA) are performed, followed by feature engineering. Regression, classification, and clustering models are trained, compared using evaluation metrics, and the best-performing model is selected.",
     "github_url": "https://github.com/surya080620/EVGuard",
-    "description": "Predicts demand and failure at US electric vehicle charging stations by comparing regression, classification and clustering models.",
+    "description": "Scores US electric vehicle charging locations for opportunity, rates their profit potential as low, medium or high, and groups similar stations.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -1319,7 +1328,7 @@
     },
     "methodology": "Data Preprocessing, Exploratory Data Analysis (EDA), Feature Engineering, Regression, Classification, Clustering, Hyperparameter Tuning, Cross-Validation, Model Evaluation, Data Visualization, Predictive Analytics.",
     "github_url": "https://github.com/Sribaln/Smart-Manufacturing-Predictive-Maintenance",
-    "description": "Predicts machine failure on the AI4I 2020 dataset so that maintenance can happen before a breakdown.",
+    "description": "Predicts whether a machine will fail and which type of failure to expect, and estimates tool wear, using the AI4I 2020 dataset.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -1457,7 +1466,7 @@
     },
     "methodology": "The dataset will be cleaned and prepared for analysis before training regression models to predict global sales, classification models to predict ESRB rating, and clustering models to segment games by sales and review performance. Cross-validation and hyperparameter tuning will be used to evaluate and compare model performance.",
     "github_url": "https://github.com/Arin-pal/Video-Game-Sales-with-Ratings",
-    "description": "Predicts global video game sales and ESRB ratings, and segments games by sales and review performance.",
+    "description": "Predicts global video game sales, sorts games into low, moderate and hit sales tiers, and groups them into market segments.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -1514,7 +1523,8 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": null,
+    "scope_changed": true
   },
   {
     "id": 21,
@@ -1606,7 +1616,7 @@
     },
     "methodology": "The Capital Bike Share dataset was cleaned, encoded, scaled, and analyzed through EDA and feature engineering. Regression predicted bike rental count, while classification predicted four demand levels. Clustering identified demand patterns, followed by model evaluation, tuning, cross-validation, and visualization.",
     "github_url": "https://github.com/AkshayaAddepalli/ML_capstone_project",
-    "description": "Forecasts bike rental counts for Capital Bikeshare, classifies demand into four levels, and identifies recurring demand patterns.",
+    "description": "Predicts hourly bike rentals for Capital Bikeshare, classifies demand as low or high, and groups hours with similar weather and timing.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -1666,6 +1676,7 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": null,
+    "scope_changed": true
   }
 ]
