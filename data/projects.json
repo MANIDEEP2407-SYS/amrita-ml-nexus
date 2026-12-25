@@ -226,7 +226,7 @@
       "JavaScript",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": "https://fjc-civil-case-intelligence.streamlit.app/"
   },
   {
     "id": 4,
@@ -383,7 +383,7 @@
       "TypeScript",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": "https://cloudshield-live.streamlit.app/"
   },
   {
     "id": 6,
@@ -1530,7 +1530,7 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": "https://ml-capstone.streamlit.app/"
   },
   {
     "id": 22,

@@ -41,6 +41,8 @@ with st.container(key="sec-detail"):
                 st.button("Repository Coming Soon", disabled=True, icon=":material/schedule:")
             if p["demo_url"]:
                 st.link_button("Live demo", p["demo_url"], icon=":material/open_in_new:")
+            else:
+                st.button("No live demo yet", disabled=True, icon=":material/cloud_off:")
     with right:
         names = [p["viz"], *[TASK_VIZ[t] for t in p["tasks"] if t in TASK_VIZ]]
         views = [{"viz": v, "label": VIZ_LABELS[v]} for v in dict.fromkeys(names)]
