@@ -1,0 +1,21 @@
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#050816"
+secondaryBackgroundColor = "#0B1120"
+textColor = "#E2E8F0"
+linkColor = "#22D3EE"
+borderColor = "#25304A"
+baseRadius = "0.75rem"
+font = "Inter, sans-serif"
+headingFont = "Sora, sans-serif"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,19 @@
+{
+  "name": "Amrita ML Nexus",
+  "tagline": "Where Data Meets Intelligence",
+  "intro": "An interactive showcase of Machine Learning innovations developed by the III CSE E students of Amrita Vishwa Vidyapeetham during their 5th semester.",
+  "university": "Amrita Vishwa Vidyapeetham",
+  "department": "Department of Computer Science and Engineering",
+  "class": "III CSE E",
+  "course": "Machine Learning",
+  "course_code": "23CSE301",
+  "year": "3rd Year",
+  "semester": "5th Semester",
+  "academic_year": "2026",
+  "mentor": {
+    "name": "Bindhu K R",
+    "role": "Machine Learning Course Mentor",
+    "photo": null
+  },
+  "featured": [13, 16, 21]
+}

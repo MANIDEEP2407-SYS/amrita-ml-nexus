@@ -1,0 +1,1613 @@
+[
+  {
+    "id": 1,
+    "title": "Gig economy rideshare analytics",
+    "members": [
+      "Chhavi Yadav",
+      "E Shristi",
+      "Vishnupriya"
+    ],
+    "dataset": {
+      "name": "City of Chicago Transportation Network Providers (TNP) Trips",
+      "links": [
+        "https://data.cityofchicago.org/Transportation/Transportation-Network-Providers-Trips-2025-/6dvr-xwnh"
+      ]
+    },
+    "methodology": "Data preprocessing, EDA, feature engineering, regression (fare prediction), classification (tip prediction), clustering (neighborhood/demand segmentation), model evaluation and dashboard",
+    "github_url": "https://github.com/Shristi0620/gig-economy-rideshare-analytics",
+    "description": "Analyses Chicago rideshare trips to predict fares, predict tipping, and group neighbourhoods by demand, with the findings presented in a dashboard.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Transport & Mobility",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "regression",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Evaluation",
+      "Deployment"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 2,
+    "title": "Heart Disease Predictor and Crime Rate Prediction",
+    "members": [
+      "H Sahana",
+      "Swethambari V",
+      "Sheethal Raj"
+    ],
+    "dataset": {
+      "name": "Heart Disease Dataset and Communities and Crime Dataset",
+      "links": [
+        "https://archive.ics.uci.edu/dataset/45/heart+disease",
+        "https://archive.ics.uci.edu/dataset/183/communities+and+crime"
+      ]
+    },
+    "methodology": "Exploratory Data Analysis, Data Cleaning & Preprocessing, Feature Engineering, Classification, Clustering",
+    "github_url": "https://github.com/swethambariv7/UCI_HeartDisease_and_CommunitiesAndCrime",
+    "description": "Pairs two UCI datasets: one to predict heart disease from clinical records, the other to study crime rates across US communities.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Healthcare",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "boundary",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 3,
+    "title": "Judicial Case Outcome and Duration Prediction System",
+    "members": [
+      "Ananthvarshan K",
+      "Krithik Narayanan",
+      "Moorthi SP"
+    ],
+    "dataset": {
+      "name": "FJC Integrated Database (IDB) — U.S. Federal Court Civil Cases",
+      "links": [
+        "https://www.fjc.gov/sites/default/files/idb/datasets/cv23.sas7bdat"
+      ]
+    },
+    "methodology": "Data Preprocessing, Feature Engineering, Data Splitting, Regression Algorithms, Classification Algorithms, Dimensionality Reduction, Model Evaluation, Model Interpretation",
+    "github_url": "https://github.com/Ananthvarshan/fjc-civil-cases-ml",
+    "description": "Predicts how US federal civil cases are likely to end and how long they will take, using court records from the FJC Integrated Database.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Law & Public Policy",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "projection",
+    "pipeline": [
+      "Preprocessing",
+      "Feature Engineering",
+      "Data Splitting",
+      "Dimensionality Reduction",
+      "Model Training",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "FastAPI",
+      "JavaScript",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 4,
+    "title": "Business Financial Health & Credit Risk Intelligence Platform",
+    "members": [
+      "Ganesh",
+      "Aditya",
+      "Metuku Rishit Kumar"
+    ],
+    "dataset": {
+      "name": "Corporate Credit Rating with Financial Ratios",
+      "links": [
+        "https://www.kaggle.com/datasets/kirtandelwadia/corporate-credit-rating-with-financial-ratios/data"
+      ]
+    },
+    "methodology": "Data Collection, EDA, Data Preprocessing, Feature Engineering, Regression & Classification Modelling, Hyperparameter Tuning, Model Evaluation, Clustering, Deployment",
+    "github_url": "https://github.com/rishitkumar8/Business-Financial-Health-Credit-Risk-Intelligence-Platform",
+    "description": "Assesses corporate credit risk from financial ratios, combining rating prediction with groups of companies that share a similar financial profile.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Finance & Insurance",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "boundary",
+    "pipeline": [
+      "Data Collection",
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Tuning",
+      "Evaluation",
+      "Deployment"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": "https://creditlens-dashboard.streamlit.app"
+  },
+  {
+    "id": 5,
+    "title": "Network Traffic Analysis and Cyberattack Detection",
+    "members": [
+      "Mouli",
+      "Veda Sai",
+      "Pranay"
+    ],
+    "dataset": {
+      "name": "UNSW-NB15 network intrusion detection",
+      "links": [
+        "https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15?resource=download"
+      ]
+    },
+    "methodology": "Data preprocessing, EDA, feature engineering, regression (cloud resource abuse prediction), classification (cloud attack-type detection), clustering (workload behaviour profiling), model evaluation, and dashboard deployment.",
+    "github_url": "https://github.com/pranayr710/CloudShield",
+    "description": "Examines network traffic from UNSW-NB15 to detect and classify cyberattacks, and profiles normal and unusual workload behaviour.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Cybersecurity",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "stream",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Evaluation",
+      "Deployment"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "DBSCAN",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit",
+      "Gradio",
+      "TypeScript",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 6,
+    "title": "Football Player Performance Analysis and Evaluation",
+    "members": [
+      "Rohith",
+      "Jatheen",
+      "Santosh"
+    ],
+    "dataset": {
+      "name": "FIFA Player Performance Dataset",
+      "links": [
+        "https://www.kaggle.com/datasets/rauffauzanrambe/fifa-world-cup-2026-player-performance-dataset"
+      ]
+    },
+    "methodology": null,
+    "github_url": "https://github.com/rohith24576/ML-FIFA-project",
+    "description": "Evaluates football player performance using a FIFA player dataset.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Sports & Entertainment",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "neighbours",
+    "pipeline": [],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 7,
+    "title": "AI risk analysis and Insurance Premium Prediction",
+    "members": [
+      "G Varshith",
+      "A Manideep",
+      "G V S L Hasini"
+    ],
+    "dataset": {
+      "name": "Regression with an Insurance Dataset & Insurance Claims",
+      "links": [
+        "https://www.kaggle.com/competitions/playground-series-s4e12/data",
+        "https://www.kaggle.com/datasets/mexwell/insurance-claims"
+      ]
+    },
+    "methodology": null,
+    "github_url": "https://github.com/GVR2007/AI-risk-analysis",
+    "description": "Predicts insurance premiums and analyses risk using a premium regression dataset alongside insurance claims records.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Finance & Insurance",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "regression",
+    "pipeline": [],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 8,
+    "title": "Healthcare Cost Prediction and Patient Risk Intelligence Platform",
+    "members": [
+      "P Hema Chandra",
+      "Rohan C",
+      "K Navadeep"
+    ],
+    "dataset": {
+      "name": "Medical Insurance Cost Prediction Dataset",
+      "links": [
+        "https://www.kaggle.com/datasets/mohankrishnathalla/medical-insurance-cost-prediction"
+      ]
+    },
+    "methodology": "Data preprocessing, exploratory data analysis (EDA), feature engineering, regression (annual medical cost prediction), classification (high-risk patient prediction), clustering (patient health and insurance segmentation), model comparison, hyperparameter tuning, model evaluation, and Streamlit GUI deployment.",
+    "github_url": "https://github.com/hemu1196/Healthcare-Insurance-Cost-Prediction",
+    "description": "Predicts annual medical costs, flags high-risk patients, and segments patients by health and insurance profile in a Streamlit app.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Healthcare",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "clusters",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Tuning",
+      "Evaluation",
+      "Deployment"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": "https://healthcare-insurance-cost-prediction-mekvzuvgfimmhccezb5qjp.streamlit.app/"
+  },
+  {
+    "id": 9,
+    "title": "Telecom Customer Intelligence Platform",
+    "members": [
+      "V. Sri Nand Varma",
+      "M. Shanmukh",
+      "Mohith"
+    ],
+    "dataset": {
+      "name": "Telco Customer Churn Dataset",
+      "links": [
+        "https://www.kaggle.com/datasets/blastchar/telco-customer-churn"
+      ]
+    },
+    "methodology": "Data Collection,Data Cleaning ,EDA , Feature Engineering ,Regression (Monthly Charges), Classification (Churn) , Clustering (Customer Segments) ,Model Comparisont",
+    "github_url": "https://github.com/varma955/telecom-customer-intellegence-platform",
+    "description": "Studies Telco customers to estimate monthly charges, predict churn, and separate the customer base into segments.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Business & Retail",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "tree",
+    "pipeline": [
+      "Data Collection",
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "PCA"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 10,
+    "title": "Log file parsing for cybersecurity intrusion detection",
+    "members": [
+      "V Poojith Kumar",
+      "Aniruddha Mandal"
+    ],
+    "dataset": {
+      "name": "Canadian Institute for Cybersecurity Intrusion Detection Dataset",
+      "links": [
+        "https://www.unb.ca/cic/datasets/ids-2017.html"
+      ]
+    },
+    "methodology": "Data Collection & Understanding,Data Cleaning,Feature Engineering,Handling Class Imbalance,Model Building,Evaluation,Optional Extension",
+    "github_url": "https://github.com/ANDROIDREV-9/NetShield-AI",
+    "description": "Parses network log data from the CIC intrusion detection dataset and trains models to spot intrusions, with attention to class imbalance.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Cybersecurity",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "stream",
+    "pipeline": [
+      "Data Collection",
+      "Preprocessing",
+      "Feature Engineering",
+      "Model Training",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "XGBoost",
+      "LightGBM",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit",
+      "FastAPI",
+      "XGBoost",
+      "LightGBM",
+      "imbalanced-learn",
+      "TypeScript",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 11,
+    "title": "Retail Sales Forecasting",
+    "members": [
+      "Ramjith Renil",
+      "Siddharth M",
+      "Adithyan M"
+    ],
+    "dataset": {
+      "name": "Retail Sales Dataset",
+      "links": [
+        "https://www.kaggle.com/datasets/danielsowah123/retail-sales-dataset"
+      ]
+    },
+    "methodology": "Data Collection, Data Preprocessing, Exploratory Data Analysis (EDA), Feature Engineering, Feature Selection, Dataset Splitting (Training and Testing), Model Development, Model Evaluation, Sales Forecasting, Inventory Optimization, Result Visualization, Model Deployment",
+    "github_url": "https://github.com/Ramjith821/RetailSalestest",
+    "description": "Forecasts retail sales from historical data and applies the forecasts to inventory optimisation.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Business & Retail",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics",
+      "Time Series"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "forecast",
+    "pipeline": [
+      "Data Collection",
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Data Splitting",
+      "Model Training",
+      "Evaluation",
+      "Forecasting",
+      "Inventory Optimisation",
+      "Deployment"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Extra Trees",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 12,
+    "title": "Cardiovascular Risk Analysis and Patient Segmentation",
+    "members": [
+      "Yash Nair",
+      "Hasrath Ali",
+      "Nivesh V"
+    ],
+    "dataset": {
+      "name": "Heart Failure Diagnosis Data",
+      "links": [
+        "https://www.kaggle.com/datasets/alamshihab075/heart-failure-diagnosis-data-for-machine-learning"
+      ]
+    },
+    "methodology": "Data Preprocessing, Feature Engineering, Data Splitting, Regression Algorithms, Classification Algorithms, Dimensionality Reduction, Model Evaluation, Model Interpretation",
+    "github_url": "https://github.com/Nivesh-V/Cardiovascular-risk-analysis-ML-case-study-",
+    "description": "Analyses heart failure diagnosis data to estimate cardiovascular risk and group patients with similar profiles.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Healthcare",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "clusters",
+    "pipeline": [
+      "Preprocessing",
+      "Feature Engineering",
+      "Data Splitting",
+      "Dimensionality Reduction",
+      "Model Training",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 13,
+    "title": "Bias - Variance Analysis for Laptop Price Prediction",
+    "members": [
+      "Nitansh",
+      "Harinandhini",
+      "Maghasri"
+    ],
+    "dataset": {
+      "name": "Uncleaned Laptop Price Dataset",
+      "links": [
+        "https://www.kaggle.com/datasets/ehtishamsadiq/uncleaned-laptop-price-dataset"
+      ]
+    },
+    "methodology": "The dataset will be cleaned and prepared for analysis before training regression models of varying complexity. Bootstrap resampling will be used to evaluate the bias-variance tradeoff and overall prediction performance.",
+    "github_url": "https://github.com/BIJJUDAMA/ML_Capstone",
+    "description": "Trains laptop price models of increasing complexity and uses bootstrap resampling to show how bias and variance trade off.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Business & Retail",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "biasvariance",
+    "pipeline": [
+      "Preprocessing",
+      "Model Training",
+      "Bootstrap Resampling",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": "https://lapytics-app.streamlit.app/"
+  },
+  {
+    "id": 14,
+    "title": "AI based rail-hailing demand prediction and Service optimization",
+    "members": [
+      "Joshika A S",
+      "Samyuktha Ravichandran",
+      "Sreelakshmi"
+    ],
+    "dataset": {
+      "name": "NYC Taxi & Limousine Commission",
+      "links": [
+        "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+      ]
+    },
+    "methodology": "Collect raw ride-hailing trip data from the dataset and preprocess it by handling missing values, removing duplicates, and extracting relevant features such as date, time, and location. Perform exploratory data analysis (EDA) to identify travel patterns, peak hours, and demand trends around railway stations.",
+    "github_url": "https://github.com/SAMYUKTHARAVICHANDRAN/AI-Based-Ride-Hailing-Demand-Prediction-and-Service-Optimization",
+    "description": "Uses NYC taxi and limousine trip records to find peak hours and travel patterns, and to predict demand around railway stations.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Transport & Mobility",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "surface",
+    "pipeline": [
+      "Data Collection",
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 15,
+    "title": "Global Epidemiological Demographics and Health Trajectory",
+    "members": [
+      "Jayaditya",
+      "Rakshith",
+      "Sandeep"
+    ],
+    "dataset": {
+      "name": "Life Expectancy Data",
+      "links": [
+        "https://www.kaggle.com/datasets/lashagoch/life-expectancy-who-updated"
+      ]
+    },
+    "methodology": "Data preprocessing, EDA, feature engineering, regression (lifespan prediction) , classification (developed/developing status prediction) , clustering (socio-economic nation segmentation) , model evaluation, and Streamlit GUI deployment.",
+    "github_url": "https://github.com/rakshithkumar1040/life-expectancy-ml-capstone",
+    "description": "Uses WHO life expectancy data to predict lifespan, classify countries as developed or developing, and segment nations by socio-economic profile.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Healthcare",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "regression",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Evaluation",
+      "Deployment"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 16,
+    "title": "Real-Time Content Moderator",
+    "members": [
+      "P. Krishna Chaitanya",
+      "M. Sai Krishna Reddy",
+      "Towfeeq Rameez"
+    ],
+    "dataset": {
+      "name": "Toxic Comment Classification Challenge Dataset",
+      "links": [
+        "https://www.kaggle.com/datasets/julian3833/jigsaw-toxic-comment-classification-challenge?select=train.csv"
+      ]
+    },
+    "methodology": "Data Preprocessing, Feature Engineering, Data Splitting, Regression Algorithms, Classification Algorithms, Dimensionality Reduction, Model Evaluation, Model Interpretation",
+    "github_url": null,
+    "description": "Classifies toxic comments from the Jigsaw dataset, aiming at moderation of user content in real time.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Online Safety",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Natural Language Processing"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Dimensionality Reduction"
+    ],
+    "viz": "tokens",
+    "pipeline": [
+      "Preprocessing",
+      "Feature Engineering",
+      "Data Splitting",
+      "Dimensionality Reduction",
+      "Model Training",
+      "Evaluation"
+    ],
+    "algorithms": [],
+    "technologies": [],
+    "demo_url": null
+  },
+  {
+    "id": 17,
+    "title": "EV Charging Station Demand & Failure Prediction",
+    "members": [
+      "Guru Prasad S L",
+      "Vedhant M R",
+      "Surya Narayanan T"
+    ],
+    "dataset": {
+      "name": "EV_Charging_Stations_Feb82024",
+      "links": [
+        "https://www.kaggle.com/datasets/salvatoresaia/ev-charging-stations-us"
+      ]
+    },
+    "methodology": "Data preprocessing and exploratory data analysis (EDA) are performed, followed by feature engineering. Regression, classification, and clustering models are trained, compared using evaluation metrics, and the best-performing model is selected.",
+    "github_url": "https://github.com/surya080620/EVGuard",
+    "description": "Predicts demand and failure at US electric vehicle charging stations by comparing regression, classification and clustering models.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Transport & Mobility",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "surface",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 18,
+    "title": "Smart Manufacturing Predictive Maintenance System",
+    "members": [
+      "Amritha RS",
+      "Sribalan Rajendran",
+      "Suvakkeen Manoj D"
+    ],
+    "dataset": {
+      "name": "AI4I 2020 Predictive Maintenance Dataset",
+      "links": [
+        "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset"
+      ]
+    },
+    "methodology": "Data Preprocessing, Exploratory Data Analysis (EDA), Feature Engineering, Regression, Classification, Clustering, Hyperparameter Tuning, Cross-Validation, Model Evaluation, Data Visualization, Predictive Analytics.",
+    "github_url": "https://github.com/Sribaln/Smart-Manufacturing-Predictive-Maintenance",
+    "description": "Predicts machine failure on the AI4I 2020 dataset so that maintenance can happen before a breakdown.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Manufacturing",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "boundary",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Tuning",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "PCA"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 19,
+    "title": "Food Delivery Duration Prediction & Service Delay Classification Pipeline",
+    "members": [
+      "Kavin VC",
+      "Srisuriya JS",
+      "Sankar"
+    ],
+    "dataset": {
+      "name": "Food Delivery Dataset",
+      "links": [
+        "https://www.kaggle.com/code/gauravmalik26/food-delivery"
+      ]
+    },
+    "methodology": null,
+    "github_url": "https://github.com/Sank19-code/Online-Food-Order-Tracking",
+    "description": "Predicts how long a food delivery will take and classifies whether the service will be delayed.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Transport & Mobility",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "regression",
+    "pipeline": [],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Altair",
+      "PyDeck",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 20,
+    "title": "Analyzing Video Game Sales, Ratings, and Genres",
+    "members": [
+      "Tanush",
+      "Vivek",
+      "Arin"
+    ],
+    "dataset": {
+      "name": "Video Game Sales with Ratings",
+      "links": [
+        "https://www.kaggle.com/datasets/rush4ratio/video-game-sales-with-ratings"
+      ]
+    },
+    "methodology": "The dataset will be cleaned and prepared for analysis before training regression models to predict global sales, classification models to predict ESRB rating, and clustering models to segment games by sales and review performance. Cross-validation and hyperparameter tuning will be used to evaluate and compare model performance.",
+    "github_url": "https://github.com/Arin-pal/Video-Game-Sales-with-Ratings",
+    "description": "Predicts global video game sales and ESRB ratings, and segments games by sales and review performance.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Sports & Entertainment",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "clusters",
+    "pipeline": [
+      "Preprocessing",
+      "Model Training",
+      "Clustering",
+      "Tuning",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 21,
+    "title": "Hotel Booking",
+    "members": [
+      "Ananya Bottu",
+      "Neha Tutika",
+      "Bhamini V"
+    ],
+    "dataset": {
+      "name": "Hotel Booking Demand dataset (Antonio, Almeida & Nunes, 2019)",
+      "links": [
+        "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-02-11"
+      ]
+    },
+    "methodology": "The Hotel Booking Demand dataset (119,390 bookings) was cleaned, encoded, and scaled, then split 80/20. Logistic Regression, KNN, Decision Tree, and Random Forest were trained to predict cancellations and compared on accuracy, F1-score, and ROC-AUC.",
+    "github_url": "https://github.com/AnanyaBottu/ml-capstone",
+    "description": "Predicts hotel booking cancellations from 119,390 bookings, comparing Logistic Regression, KNN, Decision Tree and Random Forest.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Travel & Hospitality",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "forest",
+    "pipeline": [
+      "Preprocessing",
+      "Data Splitting",
+      "Model Training",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Altair",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  },
+  {
+    "id": 22,
+    "title": "Urban Bike Demand Forecasting for Smart Mobility",
+    "members": [
+      "A. Akshaya",
+      "Yasaswini",
+      "Sharon Sweety"
+    ],
+    "dataset": {
+      "name": "Capital Bike Share dataset",
+      "links": [
+        "https://www.kaggle.com/datasets/vivianyfwang/capital-bike-share-2018-20218"
+      ]
+    },
+    "methodology": "The Capital Bike Share dataset was cleaned, encoded, scaled, and analyzed through EDA and feature engineering. Regression predicted bike rental count, while classification predicted four demand levels. Clustering identified demand patterns, followed by model evaluation, tuning, cross-validation, and visualization.",
+    "github_url": "https://github.com/AkshayaAddepalli/ML_capstone_project",
+    "description": "Forecasts bike rental counts for Capital Bikeshare, classifies demand into four levels, and identifies recurring demand patterns.",
+    "description_status": "draft",
+    "problem_statement": null,
+    "objective": null,
+    "results": null,
+    "domain": "Transport & Mobility",
+    "categories": [
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Predictive Analytics",
+      "Time Series"
+    ],
+    "tasks": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Dimensionality Reduction"
+    ],
+    "viz": "forecast",
+    "pipeline": [
+      "Preprocessing",
+      "Exploratory Analysis",
+      "Feature Engineering",
+      "Model Training",
+      "Clustering",
+      "Tuning",
+      "Evaluation"
+    ],
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": null
+  }
+]
