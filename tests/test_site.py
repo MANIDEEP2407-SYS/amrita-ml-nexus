@@ -25,7 +25,7 @@ def test_json_matches_spreadsheet():
 
 
 def test_summary():
-    assert [s["value"] for s in summary(PROJECTS)][:4] == [22, 65, 22, 21]
+    assert [s["value"] for s in summary(PROJECTS)][:4] == [22, 65, 22, 22]
 
 
 def test_every_animation_exists():
@@ -45,12 +45,18 @@ def test_names():
     ({"query": "FASTAPI", "scope": "Technology"}, {3, 10}),
     ({"query": "sklearn hotel"}, {21}),
     ({"category": "Natural Language Processing"}, {16}),
-    ({"repo": "Coming soon"}, {16}),
+    ({"repo": "Coming soon"}, set()),
     ({"domain": "Cybersecurity"}, {5, 10}),
     ({"query": "no such thing"}, set()),
 ])
 def test_filters(options, ids):
     assert {p["id"] for p in filters.apply(PROJECTS, **options)} == ids
+
+
+def test_repository_filter():
+    projects = [{**p, "github_url": None} if p["id"] == 16 else p for p in PROJECTS]
+    assert [p["id"] for p in filters.apply(projects, repo="Coming soon")] == [16]
+    assert len(filters.apply(projects, repo="Available")) == 21
 
 
 def test_sort():

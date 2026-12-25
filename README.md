@@ -30,6 +30,8 @@ Everything the site shows about projects comes from **`data/projects.json`**. Ed
 | `categories`, `domain`, `algorithms`, `technologies` | Feed the filters and charts. |
 | `viz` | Card animation: `regression`, `boundary`, `clusters`, `neighbours`, `tree`, `forest`, `forecast`, `surface`, `projection`, `biasvariance`, `stream`, `tokens` or `network`. |
 | `demo_url` | Optional live demo link. |
+| `dataset_used` | Optional. The dataset the team finally used, when it differs from the spreadsheet's `dataset`. |
+| `scope_changed` | Optional. `true` adds a note that the finished project differs from the spreadsheet's methodology. |
 
 If the class spreadsheet changes, replace `data/projects.xlsx` and run `python scripts/import_excel.py`. It refreshes the spreadsheet's own fields and keeps everything else. Remove the roll number column first if the repository is public.
 

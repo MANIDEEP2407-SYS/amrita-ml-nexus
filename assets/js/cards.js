@@ -8,7 +8,7 @@ export default function ({ data, parentElement, setTriggerValue }) {
       <div class="card-body">
         <p class="card-num">Project ${String(p.id).padStart(2, "0")}<span>${esc(p.domain)}</span></p>
         <h3><a href="project?id=${p.id}" data-open="${p.id}">${esc(p.title)}</a></h3>
-        <p class="card-desc">${esc(p.description || "Description not provided.")}${p.draft ? ' <em title="Written from the spreadsheet entry. Not yet reviewed by the team.">Draft summary</em>' : ""}</p>
+        <p class="card-desc">${esc(p.description || "Description not provided.")}${p.draft ? ' <em title="Written for this site. Not yet reviewed by the team.">Draft summary</em>' : ""}</p>
         <p class="card-tasks">${p.tasks.map(esc).join(" · ")}</p>
         <ul class="tags">${p.tech.length ? p.tech.map(t => `<li>${esc(t)}</li>`).join("") + (p.more ? `<li class="more">+${p.more}</li>` : "") : '<li class="none">Technologies not provided</li>'}</ul>
         <p class="card-team">${p.members.map(esc).join(", ")}</p>

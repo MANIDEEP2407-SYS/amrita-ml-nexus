@@ -30,7 +30,7 @@ with st.container(key="sec-detail"):
     p = project
     left, right = st.columns([1.05, 1], gap="large", vertical_alignment="center")
     with left:
-        draft = '<em>Draft summary, written from the spreadsheet entry</em>' if p["description_status"] == "draft" else ""
+        draft = '<em>Draft summary, not yet reviewed by the team</em>' if p["description_status"] == "draft" else ""
         st.html(f"""<header class="detail-head"><p class="card-num">Project {p['id']:02d}<span>{e(p['domain'])}</span></p>
             <h1>{e(p['title'])}</h1><p class="lead">{e(p['description'] or 'Description not provided.')}</p>{draft}
             <p class="team"><b>Team</b>{e(', '.join(p['members']))}</p></header>""")
@@ -53,7 +53,10 @@ with st.container(key="sec-detail"):
         st.html(f'<section class="block wide"><h2>Workflow</h2><ol class="pipe">{steps}</ol>'
                 '<p class="source">Steps named in the team’s methodology.</p></section>')
 
-    data = p["dataset"]
+    data = p.get("dataset_used") or p["dataset"]
+    data_note = f"From the team’s repository. The class spreadsheet listed: {p['dataset']['name']}." if p.get("dataset_used") else ""
+    method_note = "As written in the class spreadsheet." + (
+        " The finished project differs; the summary above describes it." if p.get("scope_changed") else "")
     links = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener noreferrer">{e(u.split("//")[1].split("/")[0].removeprefix("www."))}'
                     f'{f" ({i})" if len(data["links"]) > 1 else ""}</a></li>' for i, u in enumerate(data["links"], 1))
     results = p["results"]
@@ -62,8 +65,8 @@ with st.container(key="sec-detail"):
                    if results else para(None))
     a, b = st.columns(2, gap="large")
     with a:
-        st.html(block("Methodology", para(p["methodology"]), "As written in the class spreadsheet." if p["methodology"] else "")
-                + block("Dataset", para(data["name"]) + f'<ul class="links">{links}</ul>')
+        st.html(block("Methodology", para(p["methodology"]), method_note if p["methodology"] else "")
+                + block("Dataset", para(data["name"]) + (f'<ul class="links">{links}</ul>' if links else ""), data_note)
                 + block("Problem statement", para(p["problem_statement"])) + block("Objective", para(p["objective"])))
     with b:
         found = "Found in the code of the linked repository."

@@ -15,7 +15,7 @@
     },
     "methodology": "Data preprocessing, EDA, feature engineering, regression (fare prediction), classification (tip prediction), clustering (neighborhood/demand segmentation), model evaluation and dashboard",
     "github_url": "https://github.com/Shristi0620/gig-economy-rideshare-analytics",
-    "description": "Analyses Chicago rideshare trips to predict fares, predict tipping, and group neighbourhoods by demand, with the findings presented in a dashboard.",
+    "description": "Uses Chicago taxi trips to predict a driver's daily earnings and burnout risk, and groups driver-days with similar working patterns.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -73,7 +73,12 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": "https://gig-economy-rideshare-analytics.streamlit.app/"
+    "demo_url": "https://gig-economy-rideshare-analytics.streamlit.app/",
+    "dataset_used": {
+      "name": "Chicago Taxi Trips (sample)",
+      "links": []
+    },
+    "scope_changed": true
   },
   {
     "id": 2,
@@ -323,7 +328,7 @@
     },
     "methodology": "Data preprocessing, EDA, feature engineering, regression (cloud resource abuse prediction), classification (cloud attack-type detection), clustering (workload behaviour profiling), model evaluation, and dashboard deployment.",
     "github_url": "https://github.com/pranayr710/CloudShield",
-    "description": "Examines network traffic from UNSW-NB15 to detect and classify cyberattacks, and profiles normal and unusual workload behaviour.",
+    "description": "Classifies network flows as normal or one of nine attack types, groups traffic by behaviour, and predicts the size of the reply to each flow.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -383,7 +388,15 @@
       "TypeScript",
       "Jupyter"
     ],
-    "demo_url": "https://cloudshield-live.streamlit.app/"
+    "demo_url": "https://cloudshield-live.streamlit.app/",
+    "dataset_used": {
+      "name": "TON_IoT network data (classification and clustering) and UNSW-NB15 (regression)",
+      "links": [
+        "https://research.unsw.edu.au/projects/toniot-datasets",
+        "https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15?resource=download"
+      ]
+    },
+    "scope_changed": true
   },
   {
     "id": 6,
@@ -470,7 +483,7 @@
     },
     "methodology": null,
     "github_url": "https://github.com/GVR2007/AI-risk-analysis",
-    "description": "Predicts insurance premiums and analyses risk using a premium regression dataset alongside insurance claims records.",
+    "description": "Scores loan applicants for risk, flags insurance claims that may be fraudulent, and groups credit card holders into segments. A bonus study predicts insurance premiums.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -519,7 +532,14 @@
       "Seaborn",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": "https://risk-desk-mz93.onrender.com/#overview",
+    "dataset_used": {
+      "name": "Financial Risk for Loan Approval, Insurance Claims and Credit Card (CC GENERAL), plus the Kaggle insurance premium data for the bonus study",
+      "links": [
+        "https://www.kaggle.com/competitions/playground-series-s4e12/data",
+        "https://www.kaggle.com/datasets/mexwell/insurance-claims"
+      ]
+    }
   },
   {
     "id": 8,
@@ -915,7 +935,7 @@
     },
     "methodology": "The dataset will be cleaned and prepared for analysis before training regression models of varying complexity. Bootstrap resampling will be used to evaluate the bias-variance tradeoff and overall prediction performance.",
     "github_url": "https://github.com/BIJJUDAMA/ML_Capstone",
-    "description": "Trains laptop price models of increasing complexity and uses bootstrap resampling to show how bias and variance trade off.",
+    "description": "Predicts laptop prices, sorts laptops into price tiers and groups similar hardware, comparing regression models of increasing complexity.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -971,7 +991,8 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": "https://lapytics-app.streamlit.app/"
+    "demo_url": "https://lapytics-app.streamlit.app/",
+    "scope_changed": true
   },
   {
     "id": 14,
@@ -1122,7 +1143,7 @@
       "Streamlit",
       "Jupyter"
     ],
-    "demo_url": null
+    "demo_url": "https://life-expectancy-ml-capstone-zuabk6qb2zytexvsqqbnob.streamlit.app/"
   },
   {
     "id": 16,
@@ -1139,8 +1160,8 @@
       ]
     },
     "methodology": "Data Preprocessing, Feature Engineering, Data Splitting, Regression Algorithms, Classification Algorithms, Dimensionality Reduction, Model Evaluation, Model Interpretation",
-    "github_url": null,
-    "description": "Classifies toxic comments from the Jigsaw dataset, aiming at moderation of user content in real time.",
+    "github_url": "https://github.com/ChaitanyaPatnayak/ML_Project",
+    "description": "Scores user comments for toxicity, then approves each one, holds it for review or quarantines it. Trained on a sample of 50,000 comments.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
@@ -1154,6 +1175,7 @@
     "tasks": [
       "Regression",
       "Classification",
+      "Clustering",
       "Dimensionality Reduction"
     ],
     "viz": "tokens",
@@ -1165,9 +1187,45 @@
       "Model Training",
       "Evaluation"
     ],
-    "algorithms": [],
-    "technologies": [],
-    "demo_url": null
+    "algorithms": [
+      "Linear Regression",
+      "Ridge",
+      "Lasso",
+      "Elastic Net",
+      "Logistic Regression",
+      "Support Vector Machine",
+      "K-Nearest Neighbours",
+      "Naive Bayes",
+      "Decision Tree",
+      "Random Forest",
+      "Gradient Boosting",
+      "AdaBoost",
+      "Bagging",
+      "Neural Network (MLP)",
+      "K-Means",
+      "Hierarchical Clustering",
+      "PCA",
+      "t-SNE"
+    ],
+    "technologies": [
+      "Python",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Plotly",
+      "Streamlit",
+      "Jupyter"
+    ],
+    "demo_url": "https://mlproject-commentshield.streamlit.app/",
+    "dataset_used": {
+      "name": "Jigsaw Unintended Bias in Toxicity Classification (Civil Comments)",
+      "links": [
+        "https://www.kaggle.com/c/jigsaw-unintended-bias-in-toxicity-classification"
+      ]
+    }
   },
   {
     "id": 17,
@@ -1474,7 +1532,7 @@
     },
     "methodology": "The Hotel Booking Demand dataset (119,390 bookings) was cleaned, encoded, and scaled, then split 80/20. Logistic Regression, KNN, Decision Tree, and Random Forest were trained to predict cancellations and compared on accuracy, F1-score, and ROC-AUC.",
     "github_url": "https://github.com/AnanyaBottu/ml-capstone",
-    "description": "Predicts hotel booking cancellations from 119,390 bookings, comparing Logistic Regression, KNN, Decision Tree and Random Forest.",
+    "description": "Predicts nightly room rates and booking cancellations, and groups bookings into customer segments, using 119,390 hotel bookings.",
     "description_status": "draft",
     "problem_statement": null,
     "objective": null,
