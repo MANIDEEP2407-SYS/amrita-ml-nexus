@@ -1,6 +1,6 @@
 # Amrita ML Nexus
 
-**Where Data Meets Intelligence.** An interactive showcase of the Machine Learning (23CSE301) case studies by III CSE E, Amrita Vishwa Vidyapeetham, 2026. Faculty mentor: Bindhu K R.
+**Where Data Meets Intelligence.** An interactive showcase of the Machine Learning (23CSE301) case studies by III CSE E, Amrita Vishwa Vidyapeetham, 2026. Faculty mentor: Bindu K. R.
 
 Built with Streamlit, Three.js, Canvas and Plotly.
 
